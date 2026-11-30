@@ -1,0 +1,58 @@
+{
+  "programas": {
+    "facultad_mal_formateada": 1,
+    "programa_inactivo_con_matriculas": 1
+  },
+  "cursos": {
+    "curso_duplicado_codigo_distinto": 1
+  },
+  "docentes": {},
+  "estudiantes": {
+    "fecha_nacimiento_formato_no_iso": 11857,
+    "fecha_nacimiento_invalida": 88,
+    "sexo_valores_no_estandar": 1320,
+    "telefono_formato_variable": 1760,
+    "email_invalido_o_typo": 660,
+    "email_nulo": 440,
+    "dni_longitud_o_formato_invalido": 314,
+    "departamento_casing_espacios": 1540,
+    "distrito_casing_tildes": 1100,
+    "nombres_casing_espacios": 1100,
+    "apellido_materno_nulo": 660,
+    "direccion_placeholder": 550,
+    "ingreso_outlier_o_centinela": 220,
+    "duplicado_misma_persona_distinto_id": 550
+  },
+  "matriculas": {
+    "periodo_formato_variable": 2400,
+    "fecha_matricula_formato_no_estandar": 7842,
+    "monto_texto_con_simbolos": 2800,
+    "monto_negativo": 160,
+    "monto_outlier": 80,
+    "monto_nulo": 400,
+    "estado_valores_no_estandar": 2000,
+    "canal_valores_no_estandar": 1200,
+    "fk_estudiante_huerfana": 320,
+    "fk_curso_huerfana": 160,
+    "docente_nulo": 600,
+    "curso_fuera_del_programa_del_estudiante(aprox)": 240,
+    "creditos_inconsistentes_con_curso": 400,
+    "fila_duplicada_exacta": 600
+  },
+  "pagos": {
+    "schema_v1_plano_campos_renombrados": 2573,
+    "fecha_epoch_en_vez_de_iso": 953,
+    "monto_valor_como_string": 1245,
+    "moneda_USD_requiere_conversion": 654,
+    "pagador_nulo": 472,
+    "pago_duplicado_por_reintento": 679,
+    "fk_matricula_huerfana": 120
+  },
+  "evaluaciones": {
+    "nota_fuera_de_rango_0_20": 576,
+    "nota_no_numerica_NP_vacia_nula": 1147,
+    "nota_como_string_con_coma": 1351,
+    "pesos_no_suman_1": 359,
+    "promedio_final_inconsistente": 750
+  }
+}
